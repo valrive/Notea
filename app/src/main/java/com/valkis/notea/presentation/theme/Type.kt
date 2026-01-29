@@ -1,4 +1,4 @@
-package com.valkis.notea.ui.theme
+package com.valkis.notea.presentation.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle
