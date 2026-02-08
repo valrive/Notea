@@ -16,6 +16,7 @@
 # debugging stack traces.
 #-keepattributes SourceFile,LineNumberTable
 
-# If you keep the line number information, uncomment this to
-# hide the original source file name.
+# Keep line numbers and source file names for Crashlytics symbolication.
+# Para que los reportes de Crashlytics conserven líneas de código legibles tras la ofuscación
+-keepattributes SourceFile,LineNumberTable
 #-renamesourcefileattribute SourceFile
